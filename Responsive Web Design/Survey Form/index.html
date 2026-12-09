@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">Please fill out this survey form</p>
+    <form id="survey-form" method="post" action='https://register-demo.freecodecamp.org'>
+      <fieldset>
+        <label id="name-label" for="name">Name: <input id="name" name="name" type="text" required placeholder="Enter your name" /></label>
+        <label id="email-label" for="email">Email: <input id="email" name="email" type="email" required placeholder="Enter your Email"/></label>
+        <label id="number-label" for="number">Age: <input id="number" name="number" type="number" min="13" max="120" placeholder="enter your Age"/></label>
+        <label for="dropdown">What is your current role?
+          <select id="dropdown" name="dropdown">
+            <option value="">(select one)</option>
+            <option value="1">Student</option>
+            <option value="2">Full-time Job</option>
+            <option value="3">Part-time Job</option>
+            <option value="4">Other</option>
+          </select>
+        </label>
+        </fieldset>
+        <fieldset>
+        <legend>On a scale of 1-3, how good are you?</legend>
+        <label for="1"><input id="1" type="radio" name="bad" checked value="1"/> 1</label>
+        <label for="2"><input id="2" type="radio" name="bad" value="2" /> 2</label>
+        <label for="3"><input id="3" type="radio" name="bad" value="3" />3</label>
+        </fieldset>
+        <fieldset>
+        <legend>Do you want to do this again?</legend>
+        <label for="yes"><input id="yes" type="radio" name="hm" checked value="yes"/>yes</label>
+        <label for="no"><input id="no" type="radio" name="hm" value="no" />no</label>
+        <label for="rly-no"><input id="rly-no" type="radio" name="hm" value="rly-no" />rlyyy not</label>
+        </fieldset>
+        <fieldset>
+        <legend> Check stuff to your liking?</legend>
+        <input id="check-stuff" type="checkbox" required name="checkstuff1" value="feet"/> feet
+        <input id="check-stuff" value="hands" type="checkbox" required name="checkstuff2" /> hands
+        <input id="check-stuff" value="back" type="checkbox" required name="checkstuff3" /> back
+        <input id="check-stuff" type="checkbox" required name="checkstuff4" value="neck"/> neck
+        </label>
+        </fieldset>
+        <fieldset>
+        <label for="textarea">Write your thoughts:
+          <textarea id="textarea" name="textarea" rows="3" cols="30" placeholder="Bla bla blaa..."></textarea>
+        </label>
+      </fieldset>
+      <input id="submit" type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
